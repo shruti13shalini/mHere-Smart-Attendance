@@ -4,7 +4,7 @@
 This project aims to develop a robust face recognition attendance system with anti-spoofing capabilities to prevent fraudulent attempts at marking attendance. It utilizes state-of-the-art facial recognition algorithms along with anti-spoofing techniques to ensure the system accurately identifies and verifies the faces of individuals and prevents spoofing attacks.
 
 ## Overview
-![Screenshot 2023-10-26 115939](https://github.com/Pritush09/Face-Recognition-Attandance-System-Anti-Spoof/assets/89287734/9bc34cbe-c4db-400d-a46b-b9b1b0d7e133)
+![Screenshot 2023-10-26 115939](https://github.com/shruti13shalini/Face-Recognition-Attandance-System-Anti-Spoof/assets/89287734/9bc34cbe-c4db-400d-a46b-b9b1b0d7e133)
 
 
 ### Features
@@ -16,7 +16,7 @@ This project aims to develop a robust face recognition attendance system with an
 ### Installation
 Clone the repository from GitHub.
 
-`git clone https://github.com/Pritush09/Face-Recognition-Attandance-System-Anti-Spoof.git`
+`git clone https://github.com/shruti13shalini/Face-Recognition-Attandance-System-Anti-Spoof.git`
 
 Install the required dependencies.
 
